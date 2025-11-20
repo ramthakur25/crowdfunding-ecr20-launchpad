@@ -227,3 +227,5 @@ contract CrowdFunding {
     }
 }
 0xd427744F905C8054c75d7F7953A7F1869DF8c54B
+<img width="1920" height="1032" alt="Address _ Core Testnet2 Scan - Google Chrome 11_20_2025 2_37_48 AM" src="https://github.com/user-attachments/assets/8a26c269-8075-4138-aad1-7822a2ffb16c" />
+
